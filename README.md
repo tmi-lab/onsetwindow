@@ -13,7 +13,7 @@ Given one person's sex, genotype, reserve, environment and exposure histories, `
 ## Install
 
 ```bash
-git clone <your-repo-url> onsetwindow
+git clone https://github.com/tmi-lab/onsetwindow.git
 cd onsetwindow
 pip install -e ".[dev]"      # numpy; scipy and pytest for speed and tests
 ```
