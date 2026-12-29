@@ -127,8 +127,16 @@ The tests check the kernel integral against closed forms and $T_i$ and $\rho_i$ 
 ## Responsible use
 
 - Do not commit parameter files that contain data from real participants. `.gitignore` excludes `data/` and `*.private.param`.
-- Coefficients must be estimated with causal methods (for example target-trial emulation and Mendelian randomisation, as the paper argues) before outputs are interpreted for individuals.
-- Sex enters only through the weights $w_k(s)$, as in the paper. It is a modelling choice to test, not an assumption to report as a finding.
+- Coefficients must be estimated with causal methods (for example, target-trial emulation and Mendelian randomisation, as the paper argues) before outputs are interpreted for individuals.
+- Biological sex is included through the weights $w_k(s)$, as in the paper. It is a modelling choice to test, not an assumption to be reported as a finding.
+
+## AI assistance
+
+Payam Barnaghi designed this software and specified its behaviour. Claude (Anthropic; Claude Opus 5.5 and Claude Sonnet 5.5, November 2026) wrote the code from his instructions. He reviewed the code and checked it against the equations in the Perspective. Payam Barnaghi takes responsibility for the software and its outputs.
+
+## Intended use
+
+This software is provided only to demonstrate the concept described in the accompanying paper. It is not a medical or clinical tool, and it must not be used to inform diagnosis, prognosis or treatment. The bundled example parameters are synthetic.
 
 ## Citation
 
